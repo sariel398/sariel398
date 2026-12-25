@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="50%" stop-color="#0a1633"/>
+      <stop offset="100%" stop-color="#040814"/>
+    </linearGradient>
+    <radialGradient id="pglow" cx="80%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#00c8ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00c8ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="300" fill="url(#pbg)"/>
+  <rect width="1280" height="300" fill="url(#pglow)"/>
+  <rect x="36" y="36" width="1208" height="228" rx="22" fill="none" stroke="rgba(56,189,248,0.22)" stroke-width="1.2"/>
+  <text x="84" y="132" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', Inter, sans-serif" font-size="52" font-weight="700" letter-spacing="1.5">Ronan Tayou</text>
+  <text x="84" y="178" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="24" font-weight="500">AI, Data Science &amp; Quantitative Finance</text>
+  <text x="84" y="218" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">ECE Paris · Local-First AI Systems · Computer Vision · Data Engineering · Seeking Internship (April 2027)</text>
+</svg>
