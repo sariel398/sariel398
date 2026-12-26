@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="README.md">English version</a> ·
+  <a href="https://sariel398.github.io/ronan-tayou-portfolio/">Portfolio Interactif</a> ·
   <a href="https://www.linkedin.com/in/ronan-tayou-3a7915335/">LinkedIn</a> ·
   <a href="https://sariel398.github.io/aether-quant-ai-showcase/">Vitrine Aether Quant AI</a>
 </p>
