@@ -58,12 +58,13 @@ Public repositories from my academic cohort (transparent attribution — no dire
 
 - **Languages:** Python 3.12, TypeScript / JavaScript, SQL, Swift, Bash
 - **AI & ML:** PyTorch, Apple MLX, Ollama, scikit-learn, Multimodal Vision (CLIP ViT-L/14 `1,024`-D / SigLIP2 B/16 `768`-D), Tool-Grounded LLM Agents
-- **Data & Finance:** DuckDB (`725,360` observations / `1,795` symbols), SQLite, FastAPI, Multi-Currency `Decimal` Accounting, NAV/TWR/XIRR, VaR/CVaR, Event-Driven Backtesting
+- **Data & Finance:** DuckDB (`725,605` `market_daily_bars` / `1,811` instruments), SQLite, FastAPI, Multi-Currency `Decimal` Accounting, NAV/TWR/XIRR, VaR/CVaR, Event-Driven Backtesting
 - **Frontend & Native:** Next.js 16, React, Playwright, SwiftUI
 
 ---
 
 ## Contact
 
+- **Interactive Portfolio (V1.2.2):** [sariel398.github.io/ronan-tayou-portfolio](https://sariel398.github.io/ronan-tayou-portfolio/)
 - **LinkedIn:** [linkedin.com/in/ronan-tayou-3a7915335](https://www.linkedin.com/in/ronan-tayou-3a7915335/)
 - **GitHub:** [github.com/sariel398](https://github.com/sariel398)
