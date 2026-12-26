@@ -1,23 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300">
   <defs>
-    <radialGradient id="vglow" cx="82%" cy="35%" r="55%">
-      <stop offset="0%" stop-color="#E05A33" stop-opacity="0.22"/>
-      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#07080B" stop-opacity="0"/>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="rgba(226,232,240,0.09)"/>
+    </pattern>
+    <radialGradient id="vglow" cx="84%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#050608" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="1280" height="300" fill="#07080B"/>
+  <rect width="1280" height="300" fill="#050608"/>
+  <rect width="1280" height="300" fill="url(#dots)"/>
   <rect width="1280" height="300" fill="url(#vglow)"/>
-  <!-- Kinetic trajectory lines -->
-  <path d="M520 220 C720 90, 920 260, 1240 110" stroke="#E05A33" stroke-opacity="0.45" stroke-width="2" fill="none"/>
-  <path d="M520 245 C740 130, 940 280, 1240 150" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5" fill="none"/>
-  <path d="M520 195 C700 70, 910 230, 1240 85" stroke="#14B8A6" stroke-opacity="0.25" stroke-width="1.2" fill="none"/>
-  <!-- Minimalist RT Monogram on left -->
-  <rect x="64" y="88" width="52" height="52" rx="12" fill="none" stroke="rgba(244,241,234,0.22)" stroke-width="1.5"/>
-  <path d="M77 126V102H86.5C90.2 102 93 104.5 93 108.2C93 111.7 90.4 114 86.8 114.4L93.8 126" stroke="#F4F1EA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-  <path d="M77 114.4H86.2" stroke="#F4F1EA" stroke-width="2.6" stroke-linecap="round"/>
-  <path d="M94.5 102H106.5M100.5 102V126" stroke="#E05A33" stroke-width="2.6" stroke-linecap="round"/>
-  <text x="136" y="120" fill="#F4F1EA" font-family="Georgia, serif" font-size="52" letter-spacing="-1">RONAN <tspan fill="#E05A33" font-style="italic">TAYOU</tspan></text>
-  <text x="64" y="182" fill="#F4F1EA" fill-opacity="0.82" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="500">AI Engineering · Data Science · Quantitative Finance</text>
-  <text x="64" y="220" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">ECE Paris · Exploring Intelligence (sariel398.github.io/ronan-tayou-portfolio) · Internship April 2027</text>
+  <!-- Silver 3D polygonal mesh lines (right side) -->
+  <g stroke="rgba(226,232,240,0.16)" stroke-width="1" fill="none">
+    <path d="M840 20 L940 80 L1060 30 L1180 95 L1270 40"/>
+    <path d="M810 120 L940 80 L990 175 L1130 145 L1260 190"/>
+    <path d="M850 220 L990 175 L1075 265 L1215 245 L1275 280"/>
+    <path d="M940 80 L1130 145 L1180 95 M990 175 L1060 30 M1130 145 L1215 245"/>
+  </g>
+  <path d="M760 250 C920 140, 1060 210, 1265 95" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="2" fill="none"/>
+  <path d="M760 270 C940 180, 1080 230, 1265 135" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.4" fill="none"/>
+  <!-- Geometric RT Monogram -->
+  <rect x="64" y="84" width="52" height="52" rx="12" fill="none" stroke="rgba(226,232,240,0.25)" stroke-width="1.5"/>
+  <path d="M77 122V98H86.5C90.2 98 93 100.5 93 104.2C93 107.7 90.4 110 86.8 110.4L93.8 122" stroke="#F8FAFC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M77 110.4H86.2" stroke="#F8FAFC" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M94.5 98H106.5M100.5 98V122" stroke="#22D3EE" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="136" y="118" fill="#F8FAFC" font-family="Georgia, serif" font-size="50" letter-spacing="-1">RONAN <tspan fill="#22D3EE" font-style="italic">TAYOU</tspan></text>
+  <text x="64" y="178" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="500">AI Engineering · Data Science · Quantitative Finance</text>
+  <text x="64" y="218" fill="rgba(248,250,252,0.55)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">ECE Paris · Exploring Intelligence (sariel398.github.io/ronan-tayou-portfolio) · Internship April 2027</text>
 </svg>
