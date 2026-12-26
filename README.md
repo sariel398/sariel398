@@ -19,12 +19,19 @@ I am an AI & Data Science student at **ECE Paris** (Bachelor 3 Informatique — 
 
 ## Featured Projects
 
-### 1. [Aether Quant AI — Engineering Showcase](https://github.com/sariel398/aether-quant-ai-showcase) *(Flagship)*
-Local-first quantitative finance, multi-currency portfolio accounting, and AI engineering platform (`121,382` application LOC across `543` files).
-- **Stack:** Python 3.12, FastAPI (`129` OpenAPI paths, `151` HTTP operations), Next.js 16 / TypeScript (`9` languages + RTL Arabic), DuckDB, SQLite, Apple Silicon MLX, Ollama, Swift 6 / SwiftUI.
-- **Data & Quant:** `725,360` valid daily market observations (`close_price > 0`) across `1,795` financial symbols (`2016–2026`), exact `Decimal` multi-currency FX engine (`GBX`/`GBp`, `KRW`, `JPY`, `EUR`, `USD`), NAV/TWR/XIRR/Sharpe/VaR/CVaR, simulated paper trading, Global Market Pulse, Heatmap, 3-view Screener, Scenario Studio, and tool-grounded Esoptron AI copilot (3-tier adaptive routing, human-in-the-loop basket orders).
-- **Verification (`2026-12-25`):** `1,020` Python backend tests passing (`pytest -q -m "not hardware"`), `40` frontend unit tests passing, `6/6` local services supervised, Playwright E2E, and SwiftUI `AetherCoreTests`.
-- **Links:** [Live Showcase (GitHub Pages)](https://sariel398.github.io/aether-quant-ai-showcase/) · [Demo Video (Release v1.4.0)](https://github.com/sariel398/aether-quant-ai-showcase/releases/tag/v1.4.0-showcase)
+### 1. [Aether Quant AI — Engineering Showcase](https://github.com/sariel398/aether-quant-ai-showcase) *(Flagship — V1.5.3)*
+Local-first quantitative finance, multi-currency portfolio accounting, and AI engineering platform (`124,059` application LOC across `559` files).
+
+<p align="center">
+  <a href="https://github.com/sariel398/aether-quant-ai-showcase/releases/tag/v1.5.3-showcase">
+    <img src="https://raw.githubusercontent.com/sariel398/aether-quant-ai-showcase/main/assets/screenshots/desktop/01_global_markets_1920x1080.webp" alt="Aether Quant AI V1.5.3 — Global Markets Workspace" width="760" />
+  </a>
+</p>
+
+- **Stack:** Python 3.12, FastAPI (`133` OpenAPI paths, `155` HTTP operations), Next.js 16 / TypeScript (`9` languages + RTL Arabic), DuckDB, SQLite, Apple Silicon MLX, Ollama, Swift 6 / SwiftUI.
+- **Data & Quant:** `725,605` `market_daily_bars` + `3,895` `market_crypto_daily_bars` across `1,811` cataloged instruments, free institutional connectors (**Eurostat**, **ECB SDMX**, **FRED / ALFRED**, **World Bank**, **SEC EDGAR**, **OpenFIGI**), exact `Decimal` multi-currency FX engine (`GBX`/`GBp`, `KRW`, `JPY`, `EUR`, `USD`), 6 autonomous workspaces (Global Markets, Portfolio Intelligence, Quantitative Research, Risk Management, Sentinel Monitoring, Esoptron Research).
+- **Verification (`2026-12-26`):** `1,035` Python backend tests passing (`pytest -q -m "not hardware"`), `44` frontend unit tests passing, `6` Swift `AetherCoreTests` passing, `4/4` GitHub Actions CI jobs passing (`51957865194`), and a 30-minute isolated endurance campaign (`1,800.95s`, `1,655` cycles, `14,734` requests, `0` errors).
+- **Links:** [Live Showcase (GitHub Pages)](https://sariel398.github.io/aether-quant-ai-showcase/) · [Official Video (Release v1.5.3)](https://github.com/sariel398/aether-quant-ai-showcase/releases/download/v1.5.3-showcase/AETHER_QUANT_AI_V1.5.3_OFFICIAL_SHOWCASE.mp4) · [Showcase Repo](https://github.com/sariel398/aether-quant-ai-showcase)
 
 ### 2. [Multimodal Facial Expression & Monocular Depth](https://github.com/sariel398/multimodal-facial-expression-depth) *(Featured)*
 Multimodal computer vision classifier on FER2013 (`7` classes) fusing **CLIP ViT-L/14** (`1,024`-D + `20`-D depth = `1,044`-D) and **SigLIP2 B/16** (`768`-D + `20`-D depth = `788`-D) embeddings with **20-D monocular depth relief features** (Apple Depth Pro 2) and OpenCV YuNet multi-face detection.
