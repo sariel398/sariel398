@@ -65,6 +65,6 @@ Public repositories from my academic cohort (transparent attribution — no dire
 
 ## Contact
 
-- **Interactive Portfolio (V1.2.2):** [sariel398.github.io/ronan-tayou-portfolio](https://sariel398.github.io/ronan-tayou-portfolio/)
+- **Interactive Portfolio:** [sariel398.github.io/ronan-tayou-portfolio](https://sariel398.github.io/ronan-tayou-portfolio/)
 - **LinkedIn:** [linkedin.com/in/ronan-tayou-3a7915335](https://www.linkedin.com/in/ronan-tayou-3a7915335/)
 - **GitHub:** [github.com/sariel398](https://github.com/sariel398)
