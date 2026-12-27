@@ -65,5 +65,6 @@ Dépôts publics issus de ma promotion académique (attribution transparente —
 
 ## Contact
 
+- **Portfolio interactif :** [sariel398.github.io/ronan-tayou-portfolio](https://sariel398.github.io/ronan-tayou-portfolio/)
 - **LinkedIn :** [linkedin.com/in/ronan-tayou-3a7915335](https://www.linkedin.com/in/ronan-tayou-3a7915335/)
 - **GitHub :** [github.com/sariel398](https://github.com/sariel398)
